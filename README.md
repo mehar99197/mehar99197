@@ -2,9 +2,13 @@
 <!--                        Ahmad Nawaz · GitHub Profile                  -->
 <!-- ====================================================================== -->
 
-<a href="https://github.com/mehar99197">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Ahmad%20Nawaz&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Computer%20Scientist%20·%20Security%20Researcher%20·%20Full-Stack%20%26%20ML%20Engineer&descAlignY=60&descSize=18&animation=fadeIn" alt="header"/>
-</a>
+<h1 align="center">Ahmad Nawaz</h1>
+
+<p align="center">
+  <img width="100%" src="./assets/profile-banner.svg" alt="Animated engineering banner highlighting algorithms, application security, and machine learning" />
+</p>
+
+<p align="center"><strong>Computer Scientist · Security Researcher · Full-Stack &amp; ML Engineer</strong></p>
 
 <p align="center">
   <img width="210" src="https://raw.githubusercontent.com/mehar99197/mehar99197/main/assets/avatar.png" alt="Ahmad Nawaz" />
@@ -144,10 +148,6 @@ Machine Learning Engineering        █████████████░�
 <p align="center">
   <a href="mailto:meharahmad6599197@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
   <a href="https://github.com/mehar99197"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github"/></a>
-  <!-- Add your real profile links below -->
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" alt="hackerone"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="leetcode"/></a>
 </p>
 
 ---
@@ -155,5 +155,3 @@ Machine Learning Engineering        █████████████░�
 <p align="center">
   <i>“First, solve the problem. Then, write the code.” — and always know how an attacker would read it.</i>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="footer"/>
